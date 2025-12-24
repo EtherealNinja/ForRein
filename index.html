@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="christmas">
+      <img src="MERRY CHRISTMAS!.png">
+    </div>
+    <div class="cats">
+        <div class="cat1">
+          <img src="cat1.jpg">
+        </div>
+        <div class="cat2">
+          <img src="cat2.jpg">
+        </div>
+        <div class="cat3">
+          <img src="cat3.png">
+        </div>
+        <div class="cat4">
+          <img src="cat4.PNG">
+        </div>
+        <div class="cat5">
+          <img src="cat5.PNG">
+        </div>
+        <div class="cat6">
+          <img src="cat6.png">
+        </div>
+    </div>
+      <div class="snowfall">
+      <div class="snowflakes"></div>
+      <div class="snowflakes"></div>
+      <div class="snowflakes"></div>
+      <div class="snowflakes"></div>
+      <div class="snowflakes"></div>
+      <div class="snowflakes"></div>
+      <div class="snowflakes"></div>
+      <div class="snowflakes"></div>
+      <div class="snowflakes"></div>
+      <div class="snowflakes"></div>
+    </div>
+    <div class="container">
+      <div class="envelope-wrapper">
+        <div class="envelope">
+          <div class="letter">
+            <div class="text">
+              <strong>Dear Rein,</strong>
+              <p>
+                A jolliest christmas to you, twinny! I hope you are doing well.
+                I wish you and your family a prosperous, peaceful, and fulfilling year ahead. <br>
+                <br>
+                We may not have known each other for very long, but I'm truly grateful to have met you!
+                May God bless you with the energy and the physical and mental resilience you need to keep striving forward.<br>
+                <br>
+                You make this little man proud! Thank you for your hard work! ❤️
+              </p>
+            </div>
+          </div>
+          <div class="heart">
+            <img src="blueberry.png" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      const envelope = document.querySelector(".envelope-wrapper");
+      envelope.addEventListener("click", () => {
+        envelope.classList.toggle("flap");
+      });
+    </script>
+  </body>
+</html>
